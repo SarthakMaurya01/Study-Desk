@@ -1,0 +1,94 @@
+{
+  "questions": [
+    {
+      "id": "maths-quadratic-equations-001",
+      "subject": "maths",
+      "topic": "Quadratic equations",
+      "chapter": "Algebra",
+      "question": "For the quadratic equation x² − 5x + 6 = 0, find its roots.",
+      "answer": "Factorise: x² − 5x + 6 = (x − 2)(x − 3). Therefore, the roots are x = 2 and x = 3.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "hindi-formal-letter-001",
+      "subject": "hindi",
+      "topic": "औपचारिक पत्र",
+      "chapter": "लेखन कौशल",
+      "question": "औपचारिक पत्र लिखते समय किन मुख्य बातों का ध्यान रखना चाहिए?",
+      "answer": "प्रेषक का पता और दिनांक, प्राप्तकर्ता का पता, विषय, उचित संबोधन, स्पष्ट और विनम्र मुख्य भाग तथा समापन लिखें। दिए गए शब्द-सीमा और प्रारूप का पालन करें।",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "physics-ohms-law-001",
+      "subject": "physics",
+      "topic": "Ohm’s law",
+      "chapter": "Electricity",
+      "question": "A 4 Ω resistor is connected across a 12 V supply. Find the current through it.",
+      "answer": "By Ohm’s law, I = V/R = 12/4 = 3 A.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "computer-java-types-001",
+      "subject": "computer",
+      "topic": "Java primitive types",
+      "chapter": "Java basics",
+      "question": "Which Java primitive type is suitable for storing true or false?",
+      "answer": "Use boolean. It can hold either true or false.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "chemistry-neutralisation-001",
+      "subject": "chemistry",
+      "topic": "Acids, bases and salts",
+      "chapter": "Acids and bases",
+      "question": "What is neutralisation? Give a word equation.",
+      "answer": "Neutralisation is the reaction of an acid with a base to form salt and water. Acid + base → salt + water.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "biology-photosynthesis-001",
+      "subject": "biology",
+      "topic": "Photosynthesis",
+      "chapter": "Plant physiology",
+      "question": "Write the balanced word equation for photosynthesis.",
+      "answer": "Carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "history-parliament-001",
+      "subject": "history",
+      "topic": "The Union Parliament",
+      "chapter": "Civics",
+      "question": "Name the two Houses of the Indian Parliament.",
+      "answer": "The two Houses are the Lok Sabha and the Rajya Sabha. The President is also a constituent part of Parliament.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "english-language-notice-001",
+      "subject": "english-language",
+      "topic": "Notice writing",
+      "chapter": "Composition",
+      "question": "What essential information should a school event notice include?",
+      "answer": "Include a clear heading, the event, intended audience, date and time, venue, and any action readers need to take. Keep the notice concise and within the required word limit.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "english-literature-metaphor-001",
+      "subject": "english-literature",
+      "topic": "Literary devices",
+      "chapter": "Poetry and prose",
+      "question": "What is a metaphor?",
+      "answer": "A metaphor describes one thing as another to suggest a comparison, without using 'like' or 'as'. Explain how the comparison contributes to meaning or tone in the text.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    },
+    {
+      "id": "geography-map-reference-001",
+      "subject": "geography",
+      "topic": "Topographical map skills",
+      "chapter": "Map work",
+      "question": "In a four-figure grid reference, which is read first: eastings or northings?",
+      "answer": "Read eastings first and northings second: go along the corridor, then up the stairs.",
+      "source": { "type": "practice", "label": "Original practice question" }
+    }
+  ]
+}
